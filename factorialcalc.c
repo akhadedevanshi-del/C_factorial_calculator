@@ -9,7 +9,7 @@ int main()
 	{
 		f=f*i;
 	}
-	printf("factorial of the given number %d is =%d",n,f);
+	printf("factorial of %d is = %d",n,f);
 	return 0;
 
 }
